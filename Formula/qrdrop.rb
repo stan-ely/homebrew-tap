@@ -4,29 +4,29 @@
 class Qrdrop < Formula
   desc "Send a file straight from one device to another, end-to-end encrypted"
   homepage "https://github.com/stan-ely/qrdrop"
-  version "0.7.0"
+  version "0.8.0"
   license "MIT"
 
   # The Rust CLI, one binary per platform from the GitHub Release.
   # Linux's is static (musl), so it runs on any distribution.
   on_macos do
     on_arm do
-      url "https://github.com/stan-ely/qrdrop/releases/download/v0.7.0/qrdrop-0.7.0-aarch64-apple-darwin.tar.gz"
-      sha256 "ac9bc98a102c31ff59f0751926377067561cfbfaade888885434f031e57b96fc"
+      url "https://github.com/stan-ely/qrdrop/releases/download/v0.8.0/qrdrop-0.8.0-aarch64-apple-darwin.tar.gz"
+      sha256 "2c047c46e8c685a3989321ab4a3fddc3d50619f9852d9c440b069a27c965639d"
     end
     on_intel do
-      url "https://github.com/stan-ely/qrdrop/releases/download/v0.7.0/qrdrop-0.7.0-x86_64-apple-darwin.tar.gz"
-      sha256 "aa68cbd918f9d50ea320591eadd55b59dd47bfcf2ddaa43fc55266d668fa73ac"
+      url "https://github.com/stan-ely/qrdrop/releases/download/v0.8.0/qrdrop-0.8.0-x86_64-apple-darwin.tar.gz"
+      sha256 "5d97e6b217c0d683920b297d0de42cae5a5193404950270f4387d77469ba302e"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/stan-ely/qrdrop/releases/download/v0.7.0/qrdrop-0.7.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "cb71f7d319bdc65d2b8356094041b58fc0bf680343d3e592738ab371ea364728"
+      url "https://github.com/stan-ely/qrdrop/releases/download/v0.8.0/qrdrop-0.8.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "251b8750b9a16259613d8b5620c77dca010e4fc7da39d671ca0c2553ddbe92ca"
     end
     on_intel do
-      url "https://github.com/stan-ely/qrdrop/releases/download/v0.7.0/qrdrop-0.7.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "33214394f7b905fe0ed173681faad89536947a3a604042d577402a3541a1c1d8"
+      url "https://github.com/stan-ely/qrdrop/releases/download/v0.8.0/qrdrop-0.8.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8cf9599f20f20e648011ca1452f0db12381c0d417d44dbca9bd9fa3882f247b8"
     end
   end
 
