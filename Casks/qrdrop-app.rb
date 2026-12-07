@@ -2,10 +2,10 @@
 # Hand edits here are overwritten on the next release; change the
 # template in that workflow instead.
 cask "qrdrop-app" do
-  version "1.4.0"
-  sha256 "afbd8f1330e26d12045ad1ade6176493787a779e3a35c833fa071b9f6b177ce9"
+  version "1.5.0"
+  sha256 "885b1ac500d4f156ac12a54f986291c726443cc000e0882df0df70af844988c9"
 
-  url "https://github.com/stan-ely/qrdrop/releases/download/app-v1.4.0/qrdrop_1.4.0_aarch64.dmg",
+  url "https://github.com/stan-ely/qrdrop/releases/download/app-v1.5.0/qrdrop_1.5.0_aarch64.dmg",
       verified: "github.com/stan-ely/qrdrop/"
   name "qrdrop"
   desc "Send a file straight from one device to another, end-to-end encrypted"
